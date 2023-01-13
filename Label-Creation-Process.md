@@ -19,7 +19,7 @@ On your computer, in your **Downloads** folder, you'll see a file named with the
 3. It should show you a preview of what a label would look like.
 4. On the left, you'll see a "Mail Merge" button as shown below. Click this.
 
-<img width="1210" alt="image" src="https://user-images.githubusercontent.com/1766332/212393785-acc6f39b-ae25-43d7-85a1-922e914414dd.png">
+   ![](https://user-images.githubusercontent.com/1766332/212393785-acc6f39b-ae25-43d7-85a1-922e914414dd.png)
 
 5. Click the "Replace Spreadsheet" button
 
